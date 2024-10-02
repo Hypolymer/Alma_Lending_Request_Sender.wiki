@@ -9,7 +9,7 @@
 **Addon Installation:**
 
 - Download the Server Addon [zip folder](https://github.com/Hypolymer/Alma_Lending_Request_Sender/archive/refs/heads/main.zip).  Extract the .zip folder from inside the downloaded folder.
-- Update the ([pseudopatron.txt](https://github.com/Hypolymer/Alma_Lending_Request_Sender/blob/main/pseudopatron.txt)) file to create your Borrowing Institution, Alma pseudopatron username, and Alma Pickup Location code. You can list multiple OCLC Symbols, pseudopatron names, and Alma Pickup Location code if you have have multiple pseudopatron accounts.  If you only use one pseudopatron account for all Borrowing Institutions, only use one line with 'ALL_LIBRARIES' as the Borrowing Instituion name (example: ALL_LIBRARIES,pseudopatron_account,GENMN)
+- Update the ([pseudopatron_crosswalk.txt](https://github.com/Hypolymer/Alma_Lending_Request_Sender/blob/main/pseudopatron_crosswalk.txt)) file to create your Borrowing Institution, Alma pseudopatron username, and Alma Pickup Location code. You can list multiple OCLC Symbols, pseudopatron names, and Alma Pickup Location code if you have have multiple pseudopatron accounts.  If you only use one pseudopatron account for all Borrowing Institutions, only use one line with 'ALL_LIBRARIES' as the Borrowing Instituion name (example: ALL_LIBRARIES,pseudopatron_account,GENMN)
 - Install the Server Addon through the ILLiad Customization Manager
 - Update the Server Addon's configuration values through the Customization Manager (this can also be done directly in the [config.xml](https://github.com/Hypolymer/Alma_Lending_Request_Sender/blob/main/config.xml) file)
 
